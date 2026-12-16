@@ -13,6 +13,7 @@ Deterministic paper-trading bot for the pumpfun-replay/v2 harness: a slot-zero b
 - Four consecutive 6h slices of the dev window (local replica simulator, validated fill-for-fill against grade-local): 0.00, +0.75, +0.38, +0.40 SOL — no negative slice.
 - Parameter plateau: ±20% moves on entry gates (buy threshold, buyer count, creator-buy band), whale-sell exit size, ride threshold, stops, trails, stake fractions and the sizing ladder all stay profitable (dev +0.88 to +1.69 SOL).
 - Failure-draw robustness: under three alternate seeded transaction-failure keys the dev result stays between +1.31 and +1.69 SOL, always compliant.
+- Rebuilt-window stress (kit `--stress 5`): five resampled dev windows return -0.81 to +0.66 SOL (median -0.21); dev profit is concentrated in a few completion rides, so a forward window without one can finish near or below zero.
 
 ## Run it
 
